@@ -30,7 +30,11 @@ The following are the most important commands you will use:
 
 * Copying your changes to the **github** master repository:<br/>
   You can save your changes to the master repository with the following command:<br/>
-  `git push master origin`
+  `git push`
+
+* Copying changes on the **github** master repository to your local machine:<br/>
+  You can copy changes that your colleagues submitted to the master repository to your local machine with the following command:<br/>
+  `git pull`
 
 More information about `git` can be found on [http://git-scm.com/doc](https://git-scm.com/doc).
 
