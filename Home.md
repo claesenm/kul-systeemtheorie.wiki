@@ -1,6 +1,6 @@
 Welcome to the kul-systeemtheorie wiki!
 
-**General guidelines**: all slides, examples and so forth are to be placed in this repository. Questions related to implementation or programming (latex/python/ipython) should be asked through github via [issues](https://guides.github.com/features/issues/).
+**General guidelines**: all slides, examples and so forth are to be placed in this repository. Questions related to implementation or programming (latex/python/ipython) should be asked through this github repository via [issues](https://guides.github.com/features/issues/).
 
 Available tutorials:
 * [[git]]: guide to get starting using git and github
