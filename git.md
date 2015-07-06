@@ -19,7 +19,13 @@ You can copy the 'kul-systeemtheorie' repository to your own machine with the fo
 The following are the most important commands you will use:
 
 * Registering files:<br/>
-  If you have created a new file that should be tracked by _git_, you should register it with the following command:<br/>
+  If you have created a new file that should be tracked by _git_, or you have changed a file that _git_ is already tracking, you should register it with the following command:<br/>
   `git add <file>`
 
 * Obtaining the status of your repository:<br/>
+  The following will show a list of files that have been changed, but have not yet been registered, as well as a list of files that have been changed, and have already been registered:
+  `git status`
+
+* Committing a version to the repository:<br/>
+  By "registering" files (using the `add` command), you only enter them in the "working copy" of the repository. To really create a new version, you use the following command:
+  `git commit`
