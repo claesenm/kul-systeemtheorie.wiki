@@ -1,10 +1,12 @@
 Making presentations
 ====================
-Make a subfolder in `slides/` with a rough description of the presentation (e.g. the title). Don't use spaces! Copy `slides/setup.tex`, `slides/template.tex` and `slides/Makefile` into your newly created folder and start editing there. We have made a shell script to automate this, which you can run within the `slide` folder:
+Make a subfolder in `slides/` with a rough description of the presentation (e.g. the title). Don't use spaces! Copy `slides/setup.tex`, `slides/template.tex` and `slides/Makefile` into your newly created folder and start editing there. We have made a shell script to automate this, which you can run within the `slides/` folder:
 
 > sh make-presentation.sh NAME_OF_PRESENTATION
 
-To turn your magnificent LaTeX code into a marvelous PDF, run the following command within the folder of the presentation:
+This will create a new folder `slides/NAME_OF_PRESENTATION` that will serve as your working directory. You can freely modify files in this directory. To avoid losing a lot of work by accident, make sure you use the many advantages of version control available in [[git]].
+
+Finally, to turn your magnificent LaTeX code into a marvelous PDF, run the following command within the folder of the presentation:
 
 > make slides.pdf
 
