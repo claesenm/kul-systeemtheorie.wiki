@@ -1,12 +1,10 @@
-# Git
-
-## What is git?
+# What is git?
 
 `Git` is a [version control system](https://en.wikipedia.org/wiki/Revision_control). Using `git` allows to keep track of the changes in your project. This can be useful for several reasons, for example to compare with earlier versions.
 
 More specifically, `git` is a [distributed version control system](https://en.wikipedia.org/wiki/Distributed_revision_control). This means that, rather than a centralized server keeping a copy of the entire project's history, with clients only having the latest version, everyone keeps a full copy of the entire project's history. Technically, all copies are equivalent. However, by convention, one copy gets assigned the role of "master" copy. For the current project, the master copy is the one on **github**.
 
-## Obtaining a copy of the project
+# Obtaining a copy of the project
 
 You can copy the 'kul-systeemtheorie' repository to your own machine with the following shell command:
 
@@ -14,7 +12,7 @@ You can copy the 'kul-systeemtheorie' repository to your own machine with the fo
 
 (NOTE: If you have information on how to do this using the `git` GUI, please add it.)
 
-## Most important commands
+# Most important commands
 
 The following are the most important commands you will use:
 
@@ -33,3 +31,7 @@ The following are the most important commands you will use:
 * Copying your changes to the **github** master repository:<br/>
   You can save your changes to the master repository with the following command:<br/>
   `git push master origin`
+
+# Graphical user interface
+
+`git` also has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory.
