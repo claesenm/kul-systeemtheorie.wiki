@@ -7,3 +7,12 @@ _Git_ is a [version control system](https://en.wikipedia.org/wiki/Revision_contr
 More specifically, _git_ is a [distributed version control system](https://en.wikipedia.org/wiki/Distributed_revision_control). This means that, rather than a centralized server keeping a copy of the entire project's history, with clients only having the latest version, everyone keeps a full copy of the entire project's history. Technically, all copies are equivalent. However, by convention, one copy gets assigned the role of "master" copy. For the current project, the master copy is the one on github.
 
 ## Obtaining a copy of the project
+
+You can copy the 'kul-systeemtheorie' repository to your own machine with the following shell command:
+
+`git clone https://github.com/claesenm/kul-systeemtheorie.wiki.git`
+
+(NOTE: If you have information on how to do this using the git gui, please add it.)
+
+## Most important commands
+
