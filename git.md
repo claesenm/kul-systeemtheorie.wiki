@@ -17,13 +17,9 @@ You can copy the 'kul-systeemtheorie' repository to your own machine with the fo
 With a copy of the repository on your local machine, the typical `git` workflow that you will use to change anything will be the following:
 
 1. Start by pulling in the most recent version from the repository's master copy, using `git pull`;
-
 2. Edit files;
-
 3. Register changed files with the `git add` command;
-
 4. Create a new version locally using the `git commit` command;
-
 5. Push the new version that you created locally to the master copy, using the `git push` command.
 
 You should go through these steps for every change you want to apply. Ideally, these changes should be as small as possible, while still logically belonging together.
@@ -61,3 +57,7 @@ More information about `git` can be found on [http://git-scm.com/doc](https://gi
 # Simplifying access using SSH
 
 The `git push` command normally will ask you to log in every time. This can be tedious. You can simplify this by using `ssh` keys. To enable this, you should follow [this procedure](https://help.github.com/articles/generating-ssh-keys/).
+
+# Conflicts
+
+Conflicts can arise when you use the commands `git pull` or `git push`. This happens whenever you and one of your colleagues have made changes to the same file. In such cases, the `git pull` and `git push` commands will display an error message. Such events should be rare, as we will avoid having people simultaneously working on the same file. If you do encounter such a problem, please notify one of the teaching assistants, and we will help you resolve the conflict.
