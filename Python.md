@@ -1,3 +1,18 @@
 This is a Python programming guide, for more details on making notebooks please visit [[ipython]].
 
-todo
+Lets start at the very beginning, a very good place to start:
+* [download Python](https://docs.python.org/downloads)
+* Python installation: (official)[todo], (Windows (if official fails))[http://docs.python-guide.org/en/latest/starting/install/win/]
+* [official Python manual](https://docs.python.org/2/tutorial/)
+
+Installing new Python libraries is easy, depending on your current configuration some or all of the following will work (may require sudo priviliges):
+
+> pip install PACKAGE_NAME
+> python easy_install PACKAGE_NAME
+> apt-get install PACKAGE_NAME
+
+You will need to install the following libraries for sure:
+* [NumPy](http://www.numpy.org)
+* [matplotlib](http://matplotlib.org/)
+
+Additional neat packages are abundantly available, for example on the (Python Package Index (PyPI))[https://pypi.python.org/pypi]. You can use whichever version of Python you want, but make sure your code is compatible with Python 2.7 (the easiest way to ensure this is to use that version).
