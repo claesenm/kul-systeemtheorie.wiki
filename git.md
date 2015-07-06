@@ -32,6 +32,8 @@ The following are the most important commands you will use:
   You can save your changes to the master repository with the following command:<br/>
   `git push master origin`
 
+More information about `git` can be found on [http://git-scm.com/doc](https://git-scm.com/doc).
+
 # Graphical user interface
 
 `git` also has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory.
