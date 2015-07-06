@@ -1,4 +1,4 @@
-# What is git?
+# What is GIT?
 
 `Git` is a [version control system](https://en.wikipedia.org/wiki/Revision_control). Using `git` allows to keep track of the changes in your project. This can be useful for several reasons, for example to compare with earlier versions.
 
@@ -11,6 +11,22 @@ You can copy the 'kul-systeemtheorie' repository to your own machine with the fo
 `git clone https://github.com/claesenm/kul-systeemtheorie.git`
 
 (NOTE: If you have information on how to do this using the `git` GUI, please add it.)
+
+# Typical GIT workflow
+
+With a copy of the repository on your local machine, the typical `git` workflow that you will use to change anything will be the following:
+
+1. Start by pulling in the most recent version from the repository's master copy, using `git pull`;
+
+2. Edit files;
+
+3. Register changed files with the `git add` command;
+
+4. Create a new version locally using the `git commit` command;
+
+5. Push the new version that you created locally to the master copy, using the `git push` command.
+
+You should go through these steps for every change you want to apply. Ideally, these changes should be as small as possible, while still logically belonging together.
 
 # Most important commands
 
