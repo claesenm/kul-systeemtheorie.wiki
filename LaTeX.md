@@ -10,7 +10,7 @@ Finally, to turn your magnificent LaTeX code into a marvelous PDF, run the follo
 
 > make slides.pdf
 
-If nothing went wrong, you will now have a file called `slides.pdf`.
+If nothing went wrong, you will now have a file called `slides.pdf`. We recommend testing whether your LaTeX code works by compiling the slides after every frame you design (= run `make slides.pdf`). If you make a lot of frames without compiling it is far more difficult to debug if an error is introduced somewhere. Once you get the hang of LaTeX you don't have to do this all the time anymore.
 
 LaTeX 101
 =========
