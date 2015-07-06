@@ -19,4 +19,4 @@ You will need to install the following libraries for sure:
 * [NumPy](http://www.numpy.org)
 * [matplotlib](http://matplotlib.org/)
 
-Additional neat packages are abundantly available, for example on the (Python Package Index (PyPI))[https://pypi.python.org/pypi]. You can use whichever version of Python you want, but make sure your code is compatible with Python 2.7 (the easiest way to ensure this is to use that version).
+Additional neat packages are abundantly available, for example on the [Python Package Index (PyPI)](https://pypi.python.org/pypi). You can use whichever version of Python you want, but make sure your code is compatible with Python 2.7 (the easiest way to ensure this is to use that version).
