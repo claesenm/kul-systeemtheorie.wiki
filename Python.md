@@ -8,8 +8,12 @@ Lets start at the very beginning, a very good place to start:
 Installing new Python libraries is easy, depending on your current configuration some or all of the following will work (may require sudo priviliges):
 
 > pip install PACKAGE_NAME
-> python easy_install PACKAGE_NAME
-> apt-get install PACKAGE_NAME
+
+or download the package, unzip it and then run
+
+> python setup.py install
+
+in the freshly unzipped folder.
 
 You will need to install the following libraries for sure:
 * [NumPy](http://www.numpy.org)
