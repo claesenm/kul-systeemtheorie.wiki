@@ -40,4 +40,4 @@ More information about `git` can be found on [http://git-scm.com/doc](https://gi
 
 # Simplifying access using SSH
 
-The `git push` command normally will ask you to log in every time. This can be tedious. You can simplify this by using `ssh` keys. [This page](https://help.github.com/articles/generating-ssh-keys/) explains this in more detail.
+The `git push` command normally will ask you to log in every time. This can be tedious. You can simplify this by using `ssh` keys. To enable this, you should follow [this procedure](https://help.github.com/articles/generating-ssh-keys/).
