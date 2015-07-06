@@ -16,3 +16,10 @@ You can copy the 'kul-systeemtheorie' repository to your own machine with the fo
 
 ## Most important commands
 
+The following are the most important commands you will use:
+
+* Registering files:<br/>
+  If you have created a new file that should be tracked by _git_, you should register it with the following command:<br/>
+  `git add <file>`
+
+* Obtaining the status of your repository:<br/>
