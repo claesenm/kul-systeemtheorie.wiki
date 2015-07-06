@@ -36,4 +36,8 @@ More information about `git` can be found on [http://git-scm.com/doc](https://gi
 
 # Graphical user interface
 
-`git` also has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory.
+`git` has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory.
+
+# Simplifying access using SSH
+
+The `git push` command normally will ask you to log in every time. This can be tedious. You can simplify this by using `ssh` keys. [This page](https://help.github.com/articles/generating-ssh-keys/) explains this in more detail.
