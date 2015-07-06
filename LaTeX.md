@@ -6,7 +6,7 @@ Make a subfolder in `slides/` with a rough description of the presentation (e.g.
 
 This will create a new folder `slides/NAME_OF_PRESENTATION` that will serve as your working directory. You can freely modify files in this directory. To avoid losing a lot of work by accident, make sure you use the many advantages of version control available in [[git]].
 
-To make slides, you have to create two files, `title.tex` and `content.tex`. `title.tex` contains the title of the presentation, and is extremely simple to create. Sample content:
+To make slides, you have to edit two files, **title.tex** and **content.tex**. `title.tex` contains the title of the presentation, and is extremely simple to create. Sample content:
 
 > \title{title of my presentation}
 
