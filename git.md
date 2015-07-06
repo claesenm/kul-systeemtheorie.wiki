@@ -4,6 +4,6 @@
 
 _Git_ is a [version control system](https://en.wikipedia.org/wiki/Revision_control). Using _git_ allows to keep track of the changes in your project. This can be useful for several reasons, for example to compare with earlier versions.
 
-More specifically, _git_ is a [distributed version control system](https://en.wikipedia.org/wiki/Distributed_revision_control). While for centralized version control systems, a single server contains the TODO
+More specifically, _git_ is a [distributed version control system](https://en.wikipedia.org/wiki/Distributed_revision_control). This means that, rather than a centralized server keeping a copy of the entire project's history, with clients only having the latest version, everyone keeps a full copy of the entire project's history. Technically, all copies are equivalent. However, by convention, one copy gets assigned the role of "master" copy. For the current project, the master copy is the one on github.
 
-TODO ssh access
+## Obtaining a copy of the project
