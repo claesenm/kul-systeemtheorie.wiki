@@ -1,4 +1,17 @@
-todo
+Making presentations
+====================
+Make a subfolder in `slides/` with a rough description of the presentation (e.g. the title). Don't use spaces! Copy `slides/setup.tex`, `slides/template.tex` and `slides/Makefile` into your newly created folder and start editing there. We have made a shell script to automate this, which you can run within the `slide` folder:
+
+> sh make-presentation.sh NAME_OF_PRESENTATION
+
+To turn your magnificent LaTeX code into a marvelous PDF, run the following command within the folder of the presentation:
+
+> make slides.pdf
+
+If nothing went wrong, you will now have a file called `slides.pdf`.
+
+LaTeX 101
+=========
 
 The number one reference for LaTeX is its [Not So Short Introduction](https://tobi.oetiker.ch/lshort/lshort.pdf). Particularly relevant sections:
 * Chapter 3: typesetting mathematical formulae
