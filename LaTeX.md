@@ -23,9 +23,9 @@ If you want to start drawing simple figures, you can use TikZ and PGFPlots: [man
 
 In LaTeX, every slide is called a *frame*. The code for a single slide is as follows
 
-> \begin{frame}
-> \frametitle{Title}
-> content
-> \end{frame}
+    \begin{frame}
+    \frametitle{Title}
+    content
+    \end{frame}
 
 You can turn a single frame into multiple slides via the `\pause` command. This allows you to make slides that sequentially add content (e.g. new items).
