@@ -2,7 +2,7 @@ This is a Python programming guide, for more details on making notebooks please 
 
 Lets start at the very beginning, a very good place to start:
 * [download Python](https://docs.python.org/downloads)
-* Python installation: (official)[todo], (Windows (if official fails))[http://docs.python-guide.org/en/latest/starting/install/win/]
+* Python installation: (official)[https://wiki.python.org/moin/BeginnersGuide/Download], (Windows specific)[http://docs.python-guide.org/en/latest/starting/install/win/]
 * [official Python manual](https://docs.python.org/2/tutorial/)
 
 Installing new Python libraries is easy, depending on your current configuration some or all of the following will work (may require sudo priviliges):
