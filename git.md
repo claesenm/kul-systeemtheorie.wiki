@@ -23,9 +23,13 @@ The following are the most important commands you will use:
   `git add <file>`
 
 * Obtaining the status of your repository:<br/>
-  The following will show a list of files that have been changed, but have not yet been registered, as well as a list of files that have been changed, and have already been registered:
+  The following will show a list of files that have been changed, but have not yet been registered, as well as a list of files that have been changed, and have already been registered:<br/>
   `git status`
 
 * Committing a version to the repository:<br/>
-  By "registering" files (using the `add` command), you only enter them in the "working copy" of the repository. To really create a new version, you use the following command:
+  By "registering" files (using the `add` command), you only enter them in the "working copy" of the repository. To really create a new version, you use the following command:<br/>
   `git commit`
+
+* Copying your changes to the `github` master repository:<br/>
+  You can save your changes to the master repository with the following command:<br/>
+  `git push master origin`
