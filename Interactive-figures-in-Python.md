@@ -3,3 +3,11 @@ One of the richest libraries in Python for creating figures is the [Matplotlib l
 
 Some good resources can be found here:
 * [Example of interactive figures written completely in IPython notebook](http://jakevdp.github.io/blog/2014/01/10/d3-plugins-truly-interactive/)
+
+### Bokeh
+Another library for creating interactive figures in Python.
+* [Bokeh website](http://bokeh.pydata.org/en/latest/docs/quickstart.html)
+
+### VisPy
+VisPy is a Python library for interactive scientific visualization that is designed to be fast, scalable, and easy to use.
+* [VisPy website](http://vispy.org/)
