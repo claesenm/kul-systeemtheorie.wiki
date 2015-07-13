@@ -5,6 +5,9 @@ Lets start at the very beginning, a very good place to start:
 * Python installation: [official](https://wiki.python.org/moin/BeginnersGuide/Download), [Windows specific](http://docs.python-guide.org/en/latest/starting/install/win/)
 * [official Python manual](https://docs.python.org/2/tutorial/)
 
+Another handy and very straightforward way to install Python is to use the Anaconda Python distribution. This Python distribution automatically comes with iPython, and already has a large number of popular libraries included:
+* [Anaconda download](https://store.continuum.io/cshop/anaconda/)
+
 Installing new Python libraries is easy, depending on your current configuration some or all of the following will work (may require sudo priviliges):
 
 > pip install PACKAGE_NAME
