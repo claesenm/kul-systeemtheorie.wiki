@@ -1,2 +1,2 @@
 ### Matplotlib
-One of the richest libraries in Python for creating figures is the [Matplotlib library](http://matplotlib.org/index.html). This library can also be used to create interactive figures (e.g. data tips, ) and also allows for the use of [widgets](http://matplotlib.org/users/screenshots.html#slider-demo), such as radio buttons, sliders, etc.
+One of the richest libraries in Python for creating figures is the [Matplotlib library](http://matplotlib.org/index.html). This library can also be used to create interactive figures (e.g. data tips) and also allows for the use of [widgets](http://matplotlib.org/users/screenshots.html#slider-demo), such as radio buttons, sliders, etc. 
