@@ -6,7 +6,7 @@ Lets start at the very beginning, a very good place to start:
 * [official Python manual](https://docs.python.org/2/tutorial/)
 
 Alternatively, a handy and very straightforward way to install Python is to use the Anaconda Python distribution. This Python distribution automatically comes with iPython, and already has a large number of popular libraries included (such as NumPy, matplotlib, SciPy):
-* [Anaconda download](https://store.continuum.io/cshop/anaconda/)
+* [download Anaconda](https://store.continuum.io/cshop/anaconda/)
 
 Installing new Python libraries is easy, depending on your current configuration some or all of the following will work (may require sudo priviliges):
 
