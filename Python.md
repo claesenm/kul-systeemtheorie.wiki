@@ -20,7 +20,7 @@ in the freshly unzipped folder.
 
 You will need to install the following libraries for sure:
 * [NumPy](http://www.numpy.org): for matrix computations
-* [matplotlib](http://matplotlib.org/): for plotting, see more [here](https://github.com/claesenm/kul-systeemtheorie/wiki/_new)
+* [matplotlib](http://matplotlib.org/): for plotting, see more [here](https://github.com/claesenm/kul-systeemtheorie/wiki/Interactive-figures-in-Python)
 * [SciPy](http://docs.scipy.org/doc/scipy/reference/signal.html): for the signal processing library
 
 Additional neat packages are abundantly available, for example on the [Python Package Index (PyPI)](https://pypi.python.org/pypi). You can use whichever version of Python you want, but make sure your code is compatible with Python 2.7 (the easiest way to ensure this is to use that version).
